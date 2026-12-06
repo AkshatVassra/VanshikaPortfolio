@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+    <rect width="512" height="512" fill="#1A1A1A" rx="100"/>
+    <rect x="20" y="20" width="472" height="472" fill="none" stroke="#F18E1C" stroke-width="16" rx="80"/>
+    <text x="256" y="276" font-family="Arial, sans-serif" font-size="80" font-weight="bold" fill="#F18E1C" text-anchor="middle" dominant-baseline="middle">Corona</text>
+  </svg>
